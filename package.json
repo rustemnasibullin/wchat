@@ -1,0 +1,12 @@
+{
+    "dependencies": {
+    "events": "^3.3.0",
+    "express": "^4.17.3",
+    "mongodb": "^4.4.1",
+    "ws": "^8.2.3",
+    "path": "^0.12.7",
+    "properties-reader": "^2.2.0",
+    "mysql": "^2.18.1",
+    "pg": "^8.11.3"
+  }
+}

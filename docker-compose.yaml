@@ -1,0 +1,13 @@
+## docker-compose.yaml
+node:
+    image: node
+
+nginx:
+    image: nginx
+
+redis:
+    image: redis
+
+mongo:
+    image: mongo
+
